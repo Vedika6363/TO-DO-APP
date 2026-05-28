@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* This defines your custom colors for Tailwind v4 */
+  --color-midnight: #0D0D30;
+  --color-steel: #8B9EB2;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Updated Manual Fallback for Dark Mode using your new colors */
+.dark body, 
+.dark .min-h-screen {
+  background-color: var(--color-midnight) !important; 
+  color: #f8fafc !important;
+}
+
+.dark .bg-white {
+  background-color: #161645 !important; /* A slightly lighter Midnight for cards */
+  border-color: var(--color-steel) !important;
+}
